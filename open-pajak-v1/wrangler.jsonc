@@ -1,9 +1,0 @@
-{
-  "name": "open-pajak",
-  "main": "worker/_worker.js",
-  "compatibility_date": "2025-02-16",
-  "assets": {
-    "directory": "./dist",
-    "binding": "ASSETS"
-  }
-}

@@ -4,10 +4,10 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "dev": "wrangler dev --local",
-    "deploy": "node scripts/build.mjs && wrangler deploy"
+    "dev": "node scripts/build.mjs && cf dev ./public",
+    "deploy": "node scripts/build.mjs && cf deploy ./public"
   },
   "devDependencies": {
-    "wrangler": "^4"
+    "cf": "^1.2.0"
   }
 }

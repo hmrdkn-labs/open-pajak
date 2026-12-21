@@ -1,4 +1,5 @@
 import { URL, fileURLToPath } from 'node:url'
+import { cloudflare } from '@cloudflare/vite-plugin'
 import { devtools } from '@tanstack/devtools-vite'
 import viteReact from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
@@ -15,6 +16,7 @@ export default defineConfig({
     }),
     viteReact(),
     tailwindcss(),
+    cloudflare(),
   ],
   resolve: {
     alias: {
